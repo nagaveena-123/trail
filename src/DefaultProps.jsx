@@ -12,3 +12,4 @@ export default class DefaultProps extends Component{
       return <div>{this.props.gender}</div>;
   }
 }
+
